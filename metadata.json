@@ -1,0 +1,5 @@
+{
+  "name": "Tic-Tac-Toe AI",
+  "description": "A smart Tic-Tac-Toe game featuring an unbeatable Minimax AI opponent and game statistics.",
+  "requestFramePermissions": []
+}
